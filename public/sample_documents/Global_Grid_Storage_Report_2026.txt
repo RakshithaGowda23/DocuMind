@@ -1,0 +1,13 @@
+# Global Grid-Scale Energy Storage Deployment Report (2026)
+
+## 1. Executive Context and Market Scale
+Global utility-scale energy storage installations reached 118 GWh in annual additions during 2025, representing a 44% year-over-year expansion driven by solar-plus-storage mandates and grid congestion relief. Lithium Iron Phosphate (LFP) battery systems accounted for 82% of newly commissioned short-to-medium duration (2 to 6 hour) projects, while long-duration storage (>12 hours) relied primarily on pumped hydro and emerging green hydrogen cavern reserves.
+
+## 2. Technology Comparison: LFP Batteries vs. Green Hydrogen
+LFP battery installations deliver round-trip AC-to-AC efficiency between 86% and 91%, with rapid sub-second frequency response times. Average turnkey capital costs for 4-hour utility LFP systems declined to $215/kWh in early 2026, yielding a Levelized Cost of Storage (LCOS) of $78/MWh for daily cycling applications. In contrast, electrolytic green hydrogen storage achieves a significantly lower round-trip efficiency of 34% to 42% (electrolysis plus fuel-cell or turbine reconversion), making it uneconomical for daily arbitrage. However, hydrogen storage excels in seasonal multi-week balancing because salt-cavern storage marginal capacity costs drop below $12/kWh.
+
+## 3. Supply Chain, Safety, and Policy Mandates
+Unlike older Nickel Manganese Cobalt (NMC) chemistries, LFP cells eliminate cobalt and nickel supply bottlenecks and exhibit higher thermal runaway thresholds (above 270 degrees Celsius). Under the 2026 Grid Resilience Directive, all battery energy storage systems exceeding 50 MWh must publish quarterly thermal telemetry audits and maintain automated fire-suppression isolation zones. Notably, this directive imposes stricter audit frequency than the 2026 AI Governance Policy's quarterly bias audit only for Tier 1 workloads, as energy infrastructure audits apply uniformly to all installations above the 50 MWh threshold regardless of region.
+
+## 4. Regional Deployment Outlook (2026–2030)
+North America and the Asia-Pacific region collectively represent 74% of planned 2026–2030 capacity additions. Europe prioritizes grid-forming inverters capable of synthetic inertia to stabilize high-wind transmission corridors, targeting 45 GW of grid-forming storage by 2029. Analysts project total cumulative global battery storage will surpass 1.2 TWh by 2030 if interconnection queue delays are reduced below 18 months.

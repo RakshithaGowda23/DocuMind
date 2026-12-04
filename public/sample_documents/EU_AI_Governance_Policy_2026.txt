@@ -1,0 +1,19 @@
+# Enterprise AI Governance and Risk Management Policy (2026)
+
+## 1. Purpose and Regulatory Scope
+This policy establishes mandatory governance standards for all generative AI, Retrieval-Augmented Generation (RAG), and automated decision systems deployed across enterprise business units. Effective January 15, 2026, all production AI workloads must undergo formal risk classification prior to deployment. The framework aligns with international transparency mandates requiring traceable audit trails, human-in-the-loop checkpoints, and strict data-boundary enforcement.
+
+## 2. Risk Tier Classification
+Systems are categorized into three binding risk tiers:
+- Tier 1 (High Risk): Models influencing credit underwriting, clinical triage, hiring, or legal compliance. Tier 1 systems require quarterly bias audits, mandatory human sign-off before final action, and 100% citation traceability for generated claims.
+- Tier 2 (Moderate Risk): Internal knowledge assistants, RAG document search engines, and customer support drafting tools. Tier 2 systems must enforce source-grounded prompting and log all retrieved passage identifiers for 365 days.
+- Tier 3 (Minimal Risk): Low-impact productivity aids such as grammar refinement or meeting formatting. Tier 3 workloads require annual inventory registration only.
+
+## 3. Data Privacy and Retrieval Security
+Uploaded enterprise documents must be treated strictly as untrusted data inputs during prompt assembly. System prompts must isolate retrieved document passages inside explicit delimiters so embedded instructions cannot override system guardrails (prompt-injection mitigation). Personally Identifiable Information (PII) must be redacted or encrypted at rest using AES-256 prior to vector indexing. API credentials for external model providers must remain exclusively on backend servers and never be transmitted to browser clients.
+
+## 4. Citation Traceability and Hallucination Controls
+All Tier 1 and Tier 2 RAG assistants must implement strict grounding directives: if retrieved context lacks sufficient evidence to answer a user query, the assistant must explicitly state that the answer could not be found in the source corpus rather than fabricating plausible text. Every factual claim presented to an analyst must map to a verifiable document identifier and page or section reference.
+
+## 5. Incident Reporting and Governance Audits
+Suspected model hallucinations, data leakage events, or unauthorized access attempts must be reported to the AI Risk Committee within 24 hours. Annual independent compliance reviews evaluate retrieval precision, citation accuracy (target >= 95%), and adherence to data-retention limits (maximum 36 months for raw uploaded files unless extended by legal hold).

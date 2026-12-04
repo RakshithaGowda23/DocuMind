@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind",
+  "description": "RAG-based intelligent document question-answering, multi-document comparison, and hierarchical summarization system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "q1",
+    "question": "What are the three risk tiers defined in the 2026 Enterprise AI Governance Policy and what does Tier 1 require?",
+    "expectedDocument": "EU_AI_Governance_Policy_2026.txt",
+    "expectedKeywords": ["tier 1", "high risk", "quarterly", "bias", "human", "citation"],
+    "expectedAnswer": "The policy defines Tier 1 (High Risk), Tier 2 (Moderate Risk), and Tier 3 (Minimal Risk). Tier 1 requires quarterly bias audits, mandatory human sign-off before final action, and 100% citation traceability.",
+    "isUnsupported": false
+  },
+  {
+    "id": "q2",
+    "question": "How did hybrid retrieval perform compared to TF-IDF and semantic retrieval in the RAG benchmark study?",
+    "expectedDocument": "Enterprise_RAG_Benchmark_Study.txt",
+    "expectedKeywords": ["0.94", "0.89", "0.86", "0.71", "hybrid", "recall"],
+    "expectedAnswer": "Hybrid fusion achieved Recall@3 of 0.94 and Precision@3 of 0.89, outperforming pure dense semantic retrieval (Precision@3 0.86, Recall@3 0.91) and TF-IDF (Precision@3 0.71, Recall@3 0.74).",
+    "isUnsupported": false
+  },
+  {
+    "id": "q3",
+    "question": "What chunk size and overlap produced the best balance in the RAG benchmark experiments?",
+    "expectedDocument": "Enterprise_RAG_Benchmark_Study.txt",
+    "expectedKeywords": ["900", "160", "overlap", "22%"],
+    "expectedAnswer": "The 900-character chunk size with 160-character overlap provided the strongest balance, reducing context dilution by 22% compared to 1,600-character chunks.",
+    "isUnsupported": false
+  },
+  {
+    "id": "q4",
+    "question": "How do LFP batteries and green hydrogen compare on round-trip efficiency and capital cost?",
+    "expectedDocument": "Global_Grid_Storage_Report_2026.txt",
+    "expectedKeywords": ["86%", "91%", "34%", "42%", "215", "hydrogen"],
+    "expectedAnswer": "LFP batteries achieve 86% to 91% round-trip efficiency with 4-hour turnkey costs of $215/kWh ($78/MWh LCOS), while green hydrogen has 34% to 42% round-trip efficiency but cavern marginal storage costs below $12/kWh for seasonal balancing.",
+    "isUnsupported": false
+  },
+  {
+    "id": "q5",
+    "question": "How should uploaded documents be handled to prevent prompt injection under the AI Governance Policy?",
+    "expectedDocument": "EU_AI_Governance_Policy_2026.txt",
+    "expectedKeywords": ["untrusted", "delimiters", "override", "aes-256"],
+    "expectedAnswer": "Uploaded documents must be treated strictly as untrusted data and isolated inside explicit delimiters so embedded instructions cannot override system guardrails.",
+    "isUnsupported": false
+  },
+  {
+    "id": "q6",
+    "question": "What was the exact 2026 quarterly revenue of Acme Robotics Corporation?",
+    "expectedDocument": null,
+    "expectedKeywords": ["could not be found", "not", "uploaded documents", "unavailable"],
+    "expectedAnswer": "The answer could not be found in the uploaded documents because none of the documents mention Acme Robotics Corporation or its revenue.",
+    "isUnsupported": true
+  }
+]
